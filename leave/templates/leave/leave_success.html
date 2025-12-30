@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Leave Request Submitted</title>
+</head>
+<body>
+
+    <h1>謝謝！</h1>
+    <p>您的請假申請已送出，正在等待審核。</p>
+
+    <p>
+        <a href="{% url 'leave_request' %}">再次提交申請</a> |
+        <a href="{% url 'leave_list' %}">查看所有申請</a>
+    </p>
+
+</body>
+</html>
+

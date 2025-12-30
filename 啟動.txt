@@ -1,0 +1,11 @@
+python -m venv venv
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Unrestricted
+venv\Scripts\activate
+虛擬環境
+python manage.py createsuperuser
+建立管理員帳號
+python manage.py runserver
+執行伺服器
+http://127.0.0.1:8000/leave/request/   申請表
+    http://127.0.0.1:8000/leave/list/      申請紀錄列表
+    http://127.0.0.1:8000/admin/           後台管理（需登入）
